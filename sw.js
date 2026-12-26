@@ -1,5 +1,5 @@
 // ── DigitaHinos Plataforma | Service Worker ────────────────────────────────────────
-const CACHE_NAME = 'digitahinos-plataforma-v8';
+const CACHE_NAME = 'digitahinos-plataforma-v9';
 
 // Assets to pre-cache for offline use
 const PRECACHE_ASSETS = [
